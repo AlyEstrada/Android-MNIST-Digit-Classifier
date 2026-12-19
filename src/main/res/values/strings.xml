@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MNIST Digits</string>
+    <string name="prediction">Prediction:</string>
+    <string name="probability">Probability:</string>
+    <string name="time_cost">Time Cost:</string>
+    <string name="top_three">Top 3:</string>
+    <string name="thin">Thin</string>
+    <string name="medium">Medium</string>
+    <string name="thick">Thick</string>
+    <string name="detect">Detect</string>
+    <string name="clear">Clear</string>
+</resources>

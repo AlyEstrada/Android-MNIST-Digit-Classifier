@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.MNISTDigits" parent="Theme.Material3.Light" />
+</resources>
